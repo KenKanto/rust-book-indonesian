@@ -8,3 +8,8 @@ tmp
 .nova
 .vscode
 .zed
+
+progress.json
+gagal/
+book-id/
+book.toml.bak

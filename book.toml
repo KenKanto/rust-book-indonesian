@@ -2,13 +2,15 @@
 # in `nostarch/book.toml`!
 
 [book]
+src = "src-id"
+language = "id"
 title = "The Rust Programming Language"
 authors = ["Steve Klabnik", "Carol Nichols", "Chris Krycho", "Contributions from the Rust Community"]
 
 [output.html]
 additional-css = ["ferris.css", "theme/2018-edition.css", "theme/semantic-notes.css", "theme/listing.css"]
 additional-js = ["ferris.js"]
-git-repository-url = "https://github.com/rust-lang/book"
+git-repository-url = "https://github.com/KenKanto/rust-book-id"
 
 [output.html.search]
 use-boolean-and = true

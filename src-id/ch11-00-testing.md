@@ -1,0 +1,11 @@
+# Menulis Test Otomatis
+
+Dalam esainya tahun 1972 berjudul "The Humble Programmer," Edsger W. Dijkstra mengatakan bahwa "pengujian program bisa menjadi cara yang sangat efektif untuk menunjukkan keberadaan bug, tetapi sangat tidak memadai untuk menunjukkan ketidakhadirannya." Itu bukan berarti kita tidak boleh mencoba melakukan test sebanyak yang kita bisa!
+
+_Kebenaran_ (correctness) dalam program kita adalah sejauh mana kode kita melakukan apa yang kita maksudkan. Rust dirancang dengan perhatian yang tinggi terhadap kebenaran program, tetapi kebenaran itu kompleks dan tidak mudah dibuktikan. Sistem tipe Rust memikul sebagian besar beban ini, tetapi sistem tipe tidak bisa menangkap semuanya. Karena itu, Rust menyertakan dukungan untuk menulis test perangkat lunak otomatis.
+
+Misalkan kita menulis sebuah function `add_two` yang menambahkan 2 ke angka apa pun yang diberikan padanya. Signature function ini menerima sebuah integer sebagai parameter dan mengembalikan sebuah integer sebagai hasil. Ketika kita mengimplementasikan dan meng-compile function tersebut, Rust melakukan semua pengecekan tipe dan pengecekan borrowing yang sudah kamu pelajari sejauh ini untuk memastikan bahwa, misalnya, kita tidak memberikan nilai `String` atau reference yang tidak valid ke function ini. Tetapi Rust _tidak bisa_ memeriksa bahwa function ini akan melakukan persis apa yang kita maksudkan, yaitu mengembalikan parameter ditambah 2 dan bukan, misalnya, parameter ditambah 10 atau parameter dikurangi 50! Di sinilah test berperan.
+
+Kita bisa menulis test yang memastikan, misalnya, bahwa ketika kita memberikan `3` ke function `add_two`, nilai yang dikembalikan adalah `5`. Kita bisa menjalankan test ini setiap kali kita membuat perubahan pada kode kita untuk memastikan perilaku benar yang sudah ada tidak berubah.
+
+Testing adalah keterampilan yang kompleks: Meskipun kita tidak bisa membahas di satu bab ini setiap detail tentang cara menulis test yang baik, dalam bab ini kita akan membahas mekanisme fasilitas testing di Rust. Kita akan membahas annotation dan macro yang tersedia untukmu saat menulis test, perilaku default dan opsi yang disediakan untuk menjalankan test, serta cara mengorganisasi test menjadi unit test dan integration test.
