@@ -13,7 +13,9 @@ bahasa Indonesia. Buku aslinya tersedia di
 **Status Penerjemahan**
 
 -Status: Selesai (Draf).
+
 -Cakupan: Bab 1–21 dan Lampiran A–G.
+
 -Daftar Isi: Sudah diterjemahkan.
 
 Terjemahan ini dibuat dengan bantuan AI (terjemahan mesin) dan belum ditinjau
