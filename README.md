@@ -15,23 +15,7 @@ sepenuhnya oleh manusia, jadi tidak ada jaminan 100% akurat. Kalau menemukan
 kesalahan, silakan buka [issue](https://github.com/KenKanto/rust-book-indonesian/issues)
 atau ajukan pull request yang memperbaiki file di folder `src-id/`.
 
-## Tentang terjemahan ini
-
-- Teks terjemahan ada di `src-id/`, teks asli bahasa Inggris tetap ada di `src/`.
-- Istilah teknis (nama method, tipe data, keyword Rust, dan istilah di
-
-## Lisensi
-
-Mengikuti lisensi buku asli: [MIT](LICENSE-MIT) atau
-[Apache 2.0](LICENSE-APACHE)
-
 ---
-
-# README Asli (Bahasa Inggris)
-
-Bagian di bawah ini adalah README asli dari repositori `rust-lang/book`,
-dipertahankan apa adanya. Petunjuk build di dalamnya mengacu ke buku asli
-bahasa Inggris.
 
 # The Rust Programming Language
 
