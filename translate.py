@@ -4,7 +4,7 @@ from openai import OpenAI
 
 MODEL = os.getenv("MODEL", "deepseek-v4.1-flash")
 client = OpenAI(api_key=os.environ["API_KEY"],
-                base_url=os.getenv("BASE_URL", "https://api.thirtystore.com/v1"))
+                base_url=os.getenv("BASE_URL", "your base url"))
 
 SRC, OUT, LOG, FAIL = Path("src"), Path("src-id"), Path("progress.json"), Path("gagal")
 SYSTEM = (Path("aturan.md").read_text(encoding="utf-8") + "\n\n" +
