@@ -10,7 +10,7 @@ bahasa Indonesia. Buku aslinya tersedia di
 
 **Baca online:** https://kenkanto.github.io/rust-book-indonesian/
 
-**Status Penerjemahan**
+**Status Penerjemahan:**
 - Status: Selesai
 - Cakupan: Bab 1–21 dan Lampiran A–G.
 - Daftar Isi: Sudah diterjemahkan.
