@@ -11,9 +11,9 @@ bahasa Indonesia. Buku aslinya tersedia di
 **Baca online:** https://kenkanto.github.io/rust-book-indonesian/
 
 **Status Penerjemahan:**
-- Status: Selesai (Draf)
-- Cakupan: Bab 1–21 dan Lampiran A–G.
-- Daftar Isi: Sudah diterjemahkan.
+- Status: Selesai (Done)
+- Cakupan: Bab 1–22 dan Lampiran A–G. (Chapters 1-22)
+- Daftar Isi: Sudah diterjemahkan. (Translated)
 
 
 Terjemahan ini dibuat dengan bantuan AI (terjemahan mesin) dan belum ditinjau
