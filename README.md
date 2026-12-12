@@ -2,13 +2,13 @@
 
 # The Rust Programming Language [Edisi Bahasa Indonesia]
 
-[![Baca Online](https://img.shields.io/badge/Baca-Online-orange)](https://kenkanto.github.io/rust-book-indonesian/)
+[![Baca Online](https://img.shields.io/badge/Baca-Online-orange)](https://shabriai.github.io/rust-book-indonesian/)
 
 Ini adalah terjemahan **tidak resmi** buku _The Rust Programming Language_ ke
 bahasa Indonesia. Buku aslinya tersedia di
 [rust-lang/book](https://doc.rust-lang.org/book/).
 
-**Baca online:** https://kenkanto.github.io/rust-book-indonesian/
+**Baca online:** https://shabriai.github.io/rust-book-indonesian/
 
 **Status Penerjemahan:**
 - Status: Selesai (Done)
